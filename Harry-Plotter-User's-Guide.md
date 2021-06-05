@@ -22,7 +22,8 @@ Static Stagger Time - This is the minimum amount of time (in minutes) that needs
 Setting any of these settings to 0 will make it have no maximum/limit.
 
 ## Drives
-	The drives tab is for defining drive specific settings. For example you can set up stagger settings per drive. This is useful for when you have a fast ssd and a slow ssd. Simply add the drive by defining its base path (D:\ or E:\ etc.). Drive paths are just defined by their base path so you can also use this to define different settings per folder on the same physical drive. This also allows you to use folder mounted drives & folder mounted network drives.
+
+The drives tab is for defining drive specific settings. For example you can set up stagger settings per drive. This is useful for when you have a fast ssd and a slow ssd. Simply add the drive by defining its base path (D:\ or E:\ etc.). Drive paths are just defined by their base path so you can also use this to define different settings per folder on the same physical drive. This also allows you to use folder mounted drives & folder mounted network drives.
 
 Any jobs with temp dirs that match the drive’s base path will use that drive’s settings. In the future more options will be added to this tab such as making a cache drive to decrease copy times and increase your plots per day across your main plotting ssds. It will also allow you to define destination drives and autobalance your finished plots across them to maximize your IO lanes (whether they’re network or just between drives on the same machine).
 
@@ -34,4 +35,4 @@ The stagger manager will automatically clear temp files from non-running plot jo
 
 ## Key Management
 
-	Harry Plotter will automatically import any public keys on the local machine. (It does not read, touch or store any private keys). However you don’t need to add any keys to the local machine for harry plotter. You can import public keys manually using the “add key” button. This is useful for more secure setups where you don’t have to trust me nor any other software running on your plotting machine.
+Harry Plotter will automatically import any public keys on the local machine. (It does not read, touch or store any private keys). However you don’t need to add any keys to the local machine for harry plotter. You can import public keys manually using the “add key” button. This is useful for more secure setups where you don’t have to trust me nor any other software running on your plotting machine.
