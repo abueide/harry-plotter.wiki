@@ -1,5 +1,5 @@
 Welcome to the Harry Plotter wiki!
 
-Here you can find a list of features as well as some commonly asked questions.
-
---- Under construction ---
+### [Getting Started](https://github.com/abueide/harry-plotter/wiki/Getting-Started)
+### [Commonly Asked Questions](https://github.com/abueide/harry-plotter/wiki/Commonly-Asked-Questions)
+### [Optimization Guide](https://github.com/abueide/harry-plotter/wiki/Optimization-Guide)
