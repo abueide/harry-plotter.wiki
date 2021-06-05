@@ -9,7 +9,7 @@ Harry Plotter works on the concept of a “Plot Job”. A plot job is simply a d
 
 ## Stagger Settings
 
-	You can find the global stagger settings by going to settings -> stagger settings at the top left. These stagger settings only apply to jobs started by the stagger manager (when you click start stagger). Jobs manually started with the start button are self-managed and not accounted for by the stagger manager.
+You can find the global stagger settings by going to settings -> stagger settings at the top left. These stagger settings only apply to jobs started by the stagger manager (when you click start stagger). Jobs manually started with the start button are self-managed and not accounted for by the stagger manager.
 
 Maximum Phase 1 Plots - This is the maximum number of jobs that can be in phase 1 at any given time. It will wait to start new jobs until the number of jobs in phase 1 is less than this number.
 
