@@ -1,8 +1,3 @@
-# User’s Guide
-
-
-Hey everyone, I thought it might be helpful to go over some features of Harry Plotter and drill down into how they work with some screenshots to illustrate. I’ll also talk a bit about some upcoming features I’m working on and be transparent about some of the directions I want to take in the short/medium term.
-
 ## The Basics
 
 Harry Plotter works on the concept of a “Plot Job”. A plot job is simply a description of how you want a plot to be created. Each plot job can only make one plot at a time, but in turn you can view the stats for that particular job. You can also easily duplicate plot jobs by right clicking them and selecting duplicate to run more than 1 in parallel. This makes for easy setup and fine tuned control and monitoring of each plot you want to run in parallel.
