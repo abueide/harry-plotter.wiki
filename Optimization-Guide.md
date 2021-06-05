@@ -20,8 +20,9 @@ The static stagger is useful because it makes it less likely that plots will be 
 
 I highly recommend you test your set up using k25/26/27 plot jobs. This will make sure your stagger settings are set up how you want it and is working how you expect it to. Since the completion times are much much faster, it will help you tune some of your settings a lot faster as well since you don't have to wait 6 hours for performance results. It will also help you figure out how many plots you can run in parallel during each phase as well as find a good ram value to prevent usage of virtual memory. This will probably not, however, help you find good static stagger settings since the timings will be completely different for k32's. It might help you find good phase stagger settings though since cpu usage should be similar during the same phases I think.
 
+
+You can use k sizes lower than 32 by setting the "k" field to 25 and adding "--override-k" to the extra args field.
+
 # Trim
 
 Trimming your SSDs regularly will increase longevity & performance. How you trim your SSD can be different depending on the model of SSD. Generally you can do this by installing your ssd brand's firmware/management software. You can also set up window's auto trim/optimization feature to trim daily. I don't think you can trim dynamic disks which kinda sucks for the ones I have set up to be able to run an extra plot on my 250 GB ssd that wasn't big enough.
-
-You can use k sizes lower than 32 by setting the "k" field to 25 and adding "--override-k" to the extra args field.
