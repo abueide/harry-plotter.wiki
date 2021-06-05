@@ -1,4 +1,4 @@
-# Harry Plotter User’s Guide
+# User’s Guide
 
 
 Hey everyone, I thought it might be helpful to go over some features of Harry Plotter and drill down into how they work with some screenshots to illustrate. I’ll also talk a bit about some upcoming features I’m working on and be transparent about some of the directions I want to take in the short/medium term.
