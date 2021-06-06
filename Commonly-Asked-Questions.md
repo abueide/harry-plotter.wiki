@@ -21,3 +21,7 @@ You can find it in the .harryplotter/plotlogs/ folder of your user directory.
 ## It says failed to launch jvm when harry plotter starts up
 
 This usually is fixed by backing up & deleting the .harryplotter/ folder. You will lose all your plot job & drive configurations.
+
+## Why is it using so much CPU/RAM?
+
+Try deleting your logs folder.
