@@ -1,6 +1,6 @@
 I'm by no means a plotting expert, but I can share some of the basics & knowledge I've learned about plotting, as well as some strategies to try and optimize your settings.
 
-## How much deditated wam?
+## How much ram?
 
 Allocating above the current default ram (currently 3390 MiB) will provide no performance benefits. Using too much ram though will cause your OS to start using virtual memory (called SWAP on linux or your PAGE file on windows). Virtual memory basically creates a buffer on your ssd/hdd that acts as ram but is much much slower than ram. Generally decreasing the amount of ram each plot job uses will improve performance if it stops your OS from making chia use virtual memory. Decreasing the amount of memory each plot job has access to just means that chia won't be able to apply some performance optimizations that require a certain amount of ram. Virtual memory however will always be slower than the benefit of these optimizations, so just make sure you have enough ram to run all of your jobs. Check out the optimization guide on how to find a good ram number for your machine using k25's so you don't have to wait 6 hours between tests.
 
