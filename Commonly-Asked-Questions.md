@@ -2,7 +2,7 @@
 
 Check out the optimization guide [here](https://github.com/abueide/harry-plotter/wiki/Optimization-Guide)
 
-## Why doesn't my harry plotter show percentages? It shows "?%" instead.
+## Why doesn't it show percentages? It shows "?%" instead.
 
 Currently harry plotter calculates percentage complete based on the average plot time for that job. This means until that job has at least 1 plot done it doesn't have an average time to calculate the percentage. In the future it is planned to improve this to take into account the plot's current progress as well, but I thought this would be better than nothing for now.
 
